@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Revo Coffee</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- HEADER -->
+    <header class="header" id="header">
+      <div class="header__logo-cart">
+        <picture class="header__logo">
+          <img src="assets/images/header/headerLogo.png" alt="Revo Coffee logo" />
+        </picture>
+
+        <div class="header__cart cart" aria-label="Open cart">
+          <span class="cart__container">
+            <img
+              class="cart__icon"
+              src="assets/images/icons/iconsCart.svg"
+              alt=""
+              aria-hidden="true"
+            />
+            <span class="cart__counter">2</span>
+          </span>
+        </div>
+      </div>
+
+      <!-- hero image + play -->
+      <div class="header__media">
+        <picture class="header__picture-wrapper">
+          <img
+            src="assets/images/header/header.png"
+            alt="Coffee and brewing tools on a wooden table"
+            class="header__picture"
+          />
+        </picture>
+      </div>
+
+      <div class="header__right-bar">
+        <nav aria-label="Main navigation">
+          <ul class="navigation">
+            <li class="navigation__item navigation__item--active">
+              <a href="#header" class="navigation__link">TRANG CHỦ</a>
+            </li>
+            <li class="navigation__item">
+              <a href="#coffee-build" class="navigation__link">COFFEE</a>
+            </li>
+            <li class="navigation__item">
+              <a href="#choose-favorite" class="navigation__link">PHIN MẠ MÀU</a>
+            </li>
+            <li class="navigation__item">
+              <a href="#combo" class="navigation__link">COMBO PHIN PHÊ</a>
+            </li>
+            <li class="navigation__item">
+              <a href="#giftset" class="navigation__link">GIFTSET</a>
+            </li>
+            <li class="navigation__item">
+              <a href="#combo" class="navigation__link">LIÊN HỆ</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="header__slogan">
+        <div class="header__text">YOUR</div>
+        <div class="header__text header__text--primary">PERSONALIZED</div>
+        <div class="header__text">COFFEE</div>
+      </div>
+    </header>
+
+    <main>
+      <!-- COFFEE BUILD YOUR BASE -->
+      <section class="coffee-build" id="coffee-build">
+        <div class="coffee-build__header">
+          <div class="coffee-build__slogan">Your Personalized Coffee</div>
+          <h2 class="coffee-build__heading">COFFEE BUILD YOUR BASE</h2>
+        </div>
+
+        <div class="coffee-build__content">
+          <!-- item 1 -->
+          <div class="coffee-build__item">
+            <article class="coffee-info">
+              <picture>
+                <img
+                  src="assets/images/icons/iconsCoffeeShop.svg"
+                  alt="Nguồn gốc"
+                  class="coffee-info__icon"
+                />
+              </picture>
+              <h3 class="coffee-info__heading">Nguồn gốc</h3>
+              <p class="coffee-info__text">
+                Những hạt cà phê Arabica, Robusta đạt chất lượng theo tiêu chuẩn quốc tế.
+              </p>
+            </article>
+          </div>
+
+          <!-- item 2 -->
+          <div class="coffee-build__item">
+            <article class="coffee-info">
+              <picture>
+                <img
+                  src="assets/images/icons/iconsCoffeeBottles.svg"
+                  alt="Chất lượng"
+                  class="coffee-info__icon"
+                />
+              </picture>
+              <h3 class="coffee-info__heading">Chất lượng</h3>
+              <p class="coffee-info__text">
+                Từng một hạt cà phê là cả một quá trình tập trung cao độ của nghệ nhân cà phê.
+              </p>
+            </article>
+          </div>
+
+          <!-- item 3 -->
+          <div class="coffee-build__item">
+            <article class="coffee-info">
+              <picture>
+                <img
+                  src="assets/images/icons/iconsCoffeeChain.svg"
+                  alt="Các loại hạt"
+                  class="coffee-info__icon"
+                />
+              </picture>
+              <h3 class="coffee-info__heading">Các loại hạt</h3>
+              <p class="coffee-info__text">
+                70% chất lượng tách cà phê đến từ nguồn gốc và chất lượng green bean.
+              </p>
+            </article>
+          </div>
+
+          <!-- item 4 -->
+          <div class="coffee-build__item">
+            <article class="coffee-info">
+              <picture>
+                <img
+                  src="assets/images/icons/iconsCoffeeShopMachine.svg"
+                  alt="Pha chế"
+                  class="coffee-info__icon"
+                />
+              </picture>
+              <h3 class="coffee-info__heading">Pha chế</h3>
+              <p class="coffee-info__text">
+                Những hạt cà phê được lột xác qua quá trình rang xay kỹ lưỡng và nghiêm ngặt.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CHOOSE FAVORITE -->
+      <section class="choose-favorite" id="choose-favorite">
+        <div class="choose-favorite__background"></div>
+
+        <div class="choose-favorite__header">
+          <div class="choose-favorite__slogan">Choose Your Favorite</div>
+          <h2 class="choose-favorite__heading">CHUẨN GU ĐÚNG VỊ</h2>
+        </div>
+
+        <div class="choose-favorite__slider">
+          <div class="slider">
+            <!-- product 1 -->
+            <article class="product choose-favorite__product">
+              <picture>
+                <img
+                  src="assets/images/products/yellow_package.png"
+                  alt="REVO Morning"
+                  class="product__image"
+                />
+              </picture>
+              <div class="product__info">
+                <div class="product__main">
+                  <div class="product__price price">
+                    <span class="price__value">99.000</span>
+                  </div>
+                  <h3 class="product__name">REVO Morning</h3>
+                  <p class="product__description">đắng, hậu ngọt, hương hoa</p>
+                  <div class="product__control product-controls">
+                    <div class="product-controls__cart">MUA NGAY</div>
+                    <div class="product-controls__more">CHI TIẾT</div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- product 2 -->
+            <article class="product choose-favorite__product">
+              <picture>
+                <img
+                  src="assets/images/products/blue_package.png"
+                  alt="REVO Everyday"
+                  class="product__image"
+                />
+              </picture>
+              <div class="product__info">
+                <div class="product__main">
+                  <div class="product__price price">
+                    <span class="price__value">85.000</span>
+                  </div>
+                  <h3 class="product__name">REVO Everyday</h3>
+                  <p class="product__description">cân bằng, hậu đắng, vị chocolate</p>
+                  <div class="product__control product-controls">
+                    <div class="product-controls__cart">MUA NGAY</div>
+                    <div class="product-controls__more">CHI TIẾT</div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- product 3 -->
+            <article class="product choose-favorite__product product__opacity">
+              <picture>
+                <img
+                  src="assets/images/products/red_package.png"
+                  alt="REVO Honey"
+                  class="product__image"
+                />
+              </picture>
+              <div class="product__info">
+                <div class="product__main">
+                  <div class="product__price price">
+                    <span class="price__value">195.000</span>
+                  </div>
+                  <h3 class="product__name">REVO Honey</h3>
+                  <p class="product__description">độ ngọt cao, hậu ngọt, chua họ táo</p>
+                  <div class="product__control product-controls">
+                    <div class="product-controls__cart">MUA NGAY</div>
+                    <div class="product-controls__more">CHI TIẾT</div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- product 4 -->
+            <article class="product choose-favorite__product">
+              <picture>
+                <img
+                  src="assets/images/products/orange_package.png"
+                  alt="REVO Origin"
+                  class="product__image"
+                />
+              </picture>
+              <div class="product__info">
+                <div class="product__main">
+                  <div class="product__price price">
+                    <span class="price__value">139.000</span>
+                  </div>
+                  <h3 class="product__name">REVO Origin</h3>
+                  <p class="product__description">hậu ngọt, ít đắng, vị chua dâu</p>
+                  <div class="product__control product-controls">
+                    <div class="product-controls__cart">MUA NGAY</div>
+                    <div class="product-controls__more">CHI TIẾT</div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- product 5 -->
+            <article class="product choose-favorite__product">
+              <picture>
+                <img
+                  src="assets/images/products/brown_package.png"
+                  alt="REVO Đậm Đà"
+                  class="product__image"
+                />
+              </picture>
+              <div class="product__info">
+                <div class="product__main">
+                  <div class="product__price price">
+                    <span class="price__value">75.000</span>
+                  </div>
+                  <h3 class="product__name">REVO Đậm Đà</h3>
+                  <p class="product__description">đậm đà, đắng, truyền thống</p>
+                  <div class="product__control product-controls">
+                    <div class="product-controls__cart">MUA NGAY</div>
+                    <div class="product-controls__more">CHI TIẾT</div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- product 6 -->
+            <article class="product choose-favorite__product product__opacity">
+              <picture>
+                <img
+                  src="assets/images/products/green_package.png"
+                  alt="REVO Morning"
+                  class="product__image"
+                />
+              </picture>
+              <div class="product__info">
+                <div class="product__main">
+                  <div class="product__price price">
+                    <span class="price__value">99.000</span>
+                  </div>
+                  <h3 class="product__name">REVO Morning</h3>
+                  <p class="product__description">đắng, hậu ngọt, hươn</p>
+                  <div class="product__control product-controls">
+                    <div class="product-controls__cart">MUA NGAY</div>
+                    <div class="product-controls__more">CHI TIẾT</div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <div class="slider__right">
+              <picture class="slider__right-div">
+                <img
+                  src="assets/images/icons/right-arrow.svg"
+                  alt="Next products"
+                />
+              </picture>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- GIFTSET -->
+      <section class="giftset" id="giftset">
+        <div class="giftset__background"></div>
+
+        <div class="giftset__header">
+          <div class="giftset__slogan">Best Gift For Best Friend</div>
+          <h2 class="giftset__heading">GIFTSET</h2>
+        </div>
+
+        <div class="giftset__tab">
+          <div class="giftset__products">
+            <!-- product 1 (active) -->
+            <article class="giftset-product giftset-product--active">
+              <picture class="giftset-product__image">
+                <img
+                  src="assets/images/products/coffee_set_01.png"
+                  alt='Giftset "Cà phê phin Việt Nam"'
+                />
+              </picture>
+
+              <div class="giftset-product__info">
+                <div class="giftset-product__price">285.000</div>
+                <h3 class="giftset-product__name">
+                  Giftset "Cà phê phin Việt Nam"
+                </h3>
+                <p class="giftset-product__description">
+                  Món quà tuyệt vời dành cho người sành cà phê. Hạt cà phê được Revo cẩn trọng
+                  chọn lựa, rang xay theo công nghệ và bí quyết học hỏi từ những nghệ nhân nổi
+                  tiếng, cùng với tình yêu, sự đam mê của người làm cà phê… tạo ra những tách cà
+                  phê tinh khiết chỉ dành riêng cho bạn.
+                </p>
+
+                <div class="giftset-product__additional">
+                  <div class="giftset-product__icon coffee-type">
+                    <picture>
+                      <img
+                        src="assets/images/icons/iconsCoffeeForGiftSet.svg"
+                        alt=""
+                        aria-hidden="true"
+                      />
+                    </picture>
+                    <div class="coffee-type__info">
+                      <div class="coffee-type__heading">Loại hạt</div>
+                      <div class="coffee-type__text">Fine Robusta Blend</div>
+                    </div>
+                  </div>
+
+                  <div class="giftset-product__icon mountain">
+                    <picture>
+                      <img
+                        src="assets/images/icons/iconsMountsForGiftSet.svg"
+                        alt=""
+                        aria-hidden="true"
+                      />
+                    </picture>
+                    <div class="mountain__info">
+                      <div class="mountain__heading">Độ cao</div>
+                      <div class="mountain__text">700 - 800m</div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="giftset-product__controls product-controls">
+                  <div class="product-controls__cart">MUA NGAY</div>
+                  <div class="product-controls__more">CHI TIẾT</div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="giftset__tab-controls" aria-label="Select giftset">
+            <div class="tab-control tab-control--active">1</div>
+            <div class="tab-control">2</div>
+            <div class="tab-control">3</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- COMBO -->
+      <section class="combo" id="combo">
+        <div class="combo__background"></div>
+
+        <div class="combo__header">
+          <div class="combo__slogan">Your Personalized Coffee</div>
+          <h2 class="combo__heading">COMBO PHIN PHÊ</h2>
+        </div>
+
+        <div class="combo__slider">
+          <div class="slider">
+            <!-- combo product 1 -->
+            <article class="product combo__product">
+              <picture>
+                <img
+                  src="assets/images/products/brawn_combo.png"
+                  alt="Combo Revo Đậm Đà"
+                  class="product__image"
+                />
+              </picture>
+              <div class="product__info">
+                <div class="product__main">
+                  <div class="product__price price">
+                    <span class="price__value">155.000</span>
+                    <span class="price__discount">147.000</span>
+                  </div>
+                  <h3 class="product__name">Combo Revo Đậm Đà</h3>
+                  <p class="product__description">
+                    Hàm lượng caffein trong Revo Đậm Đà đủ mạnh để làm bạn tỉnh táo làm việc...
+                  </p>
+                  <div class="product__control product-controls">
+                    <div class="product-controls__cart">MUA NGAY</div>
+                    <div class="product-controls__more">CHI TIẾT</div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- combo product 2 -->
+            <article class="product combo__product">
+              <picture>
+                <img
+                  src="assets/images/products/blue_combo.png"
+                  alt="Combo Revo Everyday"
+                  class="product__image"
+                />
+              </picture>
+              <div class="product__info">
+                <div class="product__main">
+                  <div class="product__price price">
+                    <span class="price__value">165.000</span>
+                    <span class="price__discount">156.000</span>
+                  </div>
+                  <h3 class="product__name">Combo Revo Everyday</h3>
+                  <p class="product__description">
+                    Revo Everyday được phối trộn giữa vị đắng của hạt Robusta và hương thơm...
+                  </p>
+                  <div class="product__control product-controls">
+                    <div class="product-controls__cart">MUA NGAY</div>
+                    <div class="product-controls__more">CHI TIẾT</div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- combo product 3 -->
+            <article class="product combo__product">
+              <picture>
+                <img
+                  src="assets/images/products/red_combo.png"
+                  alt="Combo Revo Honey"
+                  class="product__image"
+                />
+              </picture>
+              <div class="product__info">
+                <div class="product__main">
+                  <div class="product__price price">
+                    <span class="price__value">275.000</span>
+                    <span class="price__discount">260.000</span>
+                  </div>
+                  <h3 class="product__name">Combo Revo Honey</h3>
+                  <p class="product__description">
+                    Honey – trong tên gọi Revo Honey đến từ phương pháp chế biến hạt Arabica...
+                  </p>
+                  <div class="product__control product-controls">
+                    <div class="product-controls__cart">MUA NGAY</div>
+                    <div class="product-controls__more">CHI TIẾT</div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- combo product 4 -->
+            <article class="product combo__product product__opacity">
+              <picture>
+                <img
+                  src="assets/images/products/green_combo.png"
+                  alt="Combo Revo Đậm Đà"
+                  class="product__image"
+                />
+              </picture>
+              <div class="product__info">
+                <div class="product__main">
+                  <div class="product__price price">
+                    <span class="price__value">249.000</span>
+                    <span class="price__discount">250.000</span>
+                  </div>
+                  <h3 class="product__name">Combo Revo Đậm Đà</h3>
+                  <p class="product__description">
+                    Hàm lượng caffein trong Revo Đậm Đà đủ mạnh để làm bạn tỉnh táo làm việc...
+                  </p>
+                  <div class="product__control product-controls">
+                    <div class="product-controls__cart">MUA NGAY</div>
+                    <div class="product-controls__more">CHI TIẾT</div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <div class="slider__opacity"></div>
+            <div class="slider__right">
+              <picture class="slider__right-div">
+                <img
+                  src="assets/images/icons/right-arrow.svg"
+                  alt="Next combos"
+                />
+              </picture>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      © Revo Coffee Việt N - 2018
+    </footer>
+  </div>
+</body>
+</html>
